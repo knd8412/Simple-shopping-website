@@ -1,0 +1,1 @@
+First load "setup.php" to setup your database then you can start
